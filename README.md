@@ -16,7 +16,7 @@ PPT를 만들 때 사진과 어울리는 배경색이나 글자색을 고르기 
 
 ## 실행 방법
 
-웹 배포: 배포 후 링크를 이곳에 추가할 예정입니다.
+웹앱 바로 사용하기: https://image-to-palette-geunhoo.streamlit.app/
 
 
 Python 3.10 이상 권장
